@@ -145,7 +145,7 @@ public class BurningCandleBlock extends CandleBlock {
                 level.setBlock(pos, newState, 3);
                 level.scheduleTick(pos, this, this.getStageBurnTicks(newState));
             }
-        }k
+        }
     }
 
     @Override
