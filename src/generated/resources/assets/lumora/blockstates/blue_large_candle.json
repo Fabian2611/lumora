@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "burn=0,candles=1,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=1,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=1,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=1,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=2,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=2,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=2,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=2,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=3,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=3,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=3,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=3,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=4,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=4,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0"
+    },
+    "burn=0,candles=4,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=0,candles=4,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_0_lit"
+    },
+    "burn=1,candles=1,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=1,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=1,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=1,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=2,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=2,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=2,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=2,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=3,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=3,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=3,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=3,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=4,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=4,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1"
+    },
+    "burn=1,candles=4,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=1,candles=4,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_1_lit"
+    },
+    "burn=2,candles=1,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=1,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=1,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=1,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=2,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=2,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=2,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=2,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=3,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=3,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=3,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=3,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=4,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=4,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2"
+    },
+    "burn=2,candles=4,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=2,candles=4,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_2_lit"
+    },
+    "burn=3,candles=1,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=1,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=1,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=1,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=2,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=2,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=2,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=2,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=3,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=3,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=3,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=3,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=4,lit=false,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=4,lit=false,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3"
+    },
+    "burn=3,candles=4,lit=true,waterlogged=false": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    },
+    "burn=3,candles=4,lit=true,waterlogged=true": {
+      "model": "lumora:block/blue_large_candle_height_3_lit"
+    }
+  }
+}

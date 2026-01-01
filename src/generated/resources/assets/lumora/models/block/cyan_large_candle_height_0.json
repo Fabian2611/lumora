@@ -1,0 +1,7 @@
+{
+  "parent": "lumora:block/template_candle_height_0",
+  "textures": {
+    "all": "lumora:block/cyan_large_candle_height_0",
+    "particle": "lumora:block/cyan_large_candle_height_0"
+  }
+}
